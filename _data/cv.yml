@@ -96,7 +96,8 @@ cv:
       - name: Test environments
         keywords: [MIL, SIL, HIL, CAN bus (basic)]
       - name: Methods
-        keywords: [Design of experiments, Statistical analysis, Data modeling, System simulation, Single-objective optimization, Data-based calibration]
+        keywords:
+          [Design of experiments, Statistical analysis, Data modeling, System simulation, Single-objective optimization, Data-based calibration]
       - name: Electrification
         keywords: [BMS calibration, Lithium battery state prediction]
 
