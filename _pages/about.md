@@ -1,7 +1,7 @@
 ---
 layout: about
 title: about
-permalink: /
+permalink: /about/
 subtitle: Control and Automation Engineer · Electrification and battery systems
 
 profile:
