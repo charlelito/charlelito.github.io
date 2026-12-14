@@ -1,6 +1,6 @@
 ---
 layout: page
-title: LINEAR ALGEBRA AND ITS APPLICATIONS
+title: Linear algebra and its applications
 description: Step-by-step solved exercises, verified in Python.
 img: assets/img/publication_preview/linear-algebra.jpg
 importance: 1
@@ -22,5 +22,5 @@ Registro dos meus estudos de álgebra linear aplicada a sistemas dinâmicos, con
 
 ## Trilha
 
-1. Álgebra linear: Strang e MIT 18.06
-2. Sistemas lineares: Stanford EE263
+1. Linear algebra and its applications: Strang e MIT 18.06
+2. Linear Systems: Stanford EE263
