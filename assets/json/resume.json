@@ -83,9 +83,7 @@
       "area": "Control and Automation Engineering",
       "studyType": "Bachelor's degree",
       "date": "2011",
-      "highlights": [
-        "Final thesis: Power factor correction using active filters."
-      ]
+      "highlights": ["Final thesis: Power factor correction using active filters."]
     }
   ],
   "publications": [
@@ -123,21 +121,11 @@
   "skills": [
     {
       "name": "Programming",
-      "keywords": [
-        "MATLAB",
-        "Python",
-        "C++",
-        "Git"
-      ]
+      "keywords": ["MATLAB", "Python", "C++", "Git"]
     },
     {
       "name": "Test environments",
-      "keywords": [
-        "MIL",
-        "SIL",
-        "HIL",
-        "CAN bus (basic)"
-      ]
+      "keywords": ["MIL", "SIL", "HIL", "CAN bus (basic)"]
     },
     {
       "name": "Methods",
@@ -152,10 +140,7 @@
     },
     {
       "name": "Electrification",
-      "keywords": [
-        "BMS calibration",
-        "Lithium battery state prediction"
-      ]
+      "keywords": ["BMS calibration", "Lithium battery state prediction"]
     }
   ],
   "languages": [
